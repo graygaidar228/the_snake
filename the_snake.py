@@ -43,12 +43,7 @@ clock = pygame.time.Clock()
 
 # Тут опишите все классы игры.
 class GameObject:
-    """
-    Базовый класс игровых обьектов.
-    Атрибуты:
-        position - позиция объекта на игровом поле.
-        body_color - цвет объекта, необходимо определить в дочерних классах.
-    """
+    """Базовый класс игровых обьектов."""
 
     def __init__(self) -> None:
         self.position = (SCREEN_CENTER_X, SCREEN_CENTER_Y)
