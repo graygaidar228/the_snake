@@ -172,6 +172,7 @@ def handle_keys(game_object) -> None:
 
 
 def main():
+    """Запуск программы"""
     # Инициализация PyGame:
     pygame.init()
     # Тут нужно создать экземпляры классов.
