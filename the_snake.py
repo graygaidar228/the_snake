@@ -43,7 +43,12 @@ clock = pygame.time.Clock()
 
 # Тут опишите все классы игры.
 class GameObject:
-    """Базовый класс игровых обьектов."""
+    """
+    Базовый класс игровых обьектов.
+    Атрибуты:
+        position - позиция объекта на игровом поле.
+        body_color - цвет объекта, необходимо определить в дочерних классах.
+    """
 
     def __init__(self) -> None:
         self.position = (SCREEN_CENTER_X, SCREEN_CENTER_Y)
@@ -171,7 +176,7 @@ def handle_keys(game_object) -> None:
                 game_object.next_direction = RIGHT
 
 
-def main():
+def main() -> None:
     """Запуск программы"""
     # Инициализация PyGame:
     pygame.init()
