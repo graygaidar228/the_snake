@@ -35,7 +35,7 @@ SPEED = 20
 screen = pg.display.set_mode((SCREEN_WIDTH, SCREEN_HEIGHT), 0, 32)
 
 # Заголовок окна игрового поля:
-pg.display.set_caption('Змейка')
+pg.display.set_caption("Змейка")
 
 # Настройка времени:
 clock = pg.time.Clock()
@@ -57,7 +57,7 @@ class GameObject:
     def draw(self) -> None:
         """Абстрактный метод. Создан для наследования"""
         raise NotImplementedError(
-            f"Метод draw() не определен в классе {self.__class__.__name__} "
+            f'Метод draw() не определен в классе {self.__class__.__name__}'
         )
 
     def draw_rect(self, position):
@@ -205,5 +205,5 @@ def main() -> None:
         pg.display.update()
 
 
-if __name__ == '__main__':
+if __name__ == "__main__":
     main()
